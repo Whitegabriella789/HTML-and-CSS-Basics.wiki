@@ -38,6 +38,17 @@ The p element is used to create paragraphs of text on a webpage, typically under
 
 <img width="467" alt="Screenshot 2024-06-24 at 4 02 27 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/82d5322c-ac0c-459b-a092-a574feda0de2">
 
+# Leaving Comments
+
+## Commenting in HTML
+
+You can leave comments that appear in the code but are hidden when previewing or viewing the result. To do so in HTML, you would start with <!-- and end the comment with -->. The comment can be of any length and any number of lines.
+
+### Example
+
+<img width="318" alt="Screenshot 2024-06-24 at 4 14 08 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/43b66360-1ec1-454f-835a-89accf3fde31">
+
+@freeCodeCamp
 
 
 
