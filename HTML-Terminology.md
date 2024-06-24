@@ -20,7 +20,15 @@ Defines the doctype.
 
 ## Elements
 
+An element is everything between the start tag and the end tag, including the tags.
+
 ### Example
+
+## Heading
+
+### Example
+
+<img width="256" alt="Screenshot 2024-06-24 at 5 13 21 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/fa619d74-95ba-4381-9dd2-81de79f5d7c4">
 
 ## Markup Language
 
@@ -37,6 +45,22 @@ Nesting is when one element is placed inside another element. The element(s) lyi
 ### Example
 
 <img width="462" alt="Screenshot 2024-06-24 at 4 48 41 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/fd9e65ae-b5b5-4756-adde-61335ded609f">
+
+## Page
+
+The visible page that lies between the <body> and </body> tags.
+
+### Example
+
+<img width="406" alt="Screenshot 2024-06-24 at 5 08 23 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/4ba0f987-5cec-48bf-ad69-4993a8b405a2">
+
+## Paragraph
+
+The text between the tags <p> and </p>.
+
+### Example
+
+<img width="371" alt="Screenshot 2024-06-24 at 5 10 20 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/fe93651e-b06c-45ea-b7eb-eb99830750c6">
 
 ## Syntax
 
