@@ -1,0 +1,24 @@
+# HTML Tags
+
+## Opening and Closing Tags
+
+HTML content is contained within an opening and closing tag.
+
+### Example
+
+<img width="413" alt="Screenshot 2024-06-24 at 3 16 56 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/925f5664-2c52-4744-b781-a816738f1edf">
+
+<img width="400" alt="Screenshot 2024-06-24 at 3 19 05 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/c5ddc725-dd37-4a75-b42e-07d33fe6844c">
+
+@freeCodeCamp
+
+## Order of Importance in Tags
+
+h1—h6 are used in order of importance. The lower the number, the higher the importance. It is recommended that users only use h1 once per page and place the less important headings below the important ones.
+
+### Example
+
+<img width="575" alt="Screenshot 2024-06-24 at 3 25 34 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/21d103f4-edab-4643-8aa9-155802cc3314">
+
+@freeCodeCamp
+ 
