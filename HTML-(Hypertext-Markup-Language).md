@@ -2,6 +2,10 @@
 
 There are some terms in HTML that are commonly used and should be known when working with HTML.
 
+## Elements
+
+### Example
+
 ## Nesting
 
 Nesting is when one element is placed inside another element. The element(s) lying between the lines of another element should be indented.
@@ -9,6 +13,10 @@ Nesting is when one element is placed inside another element. The element(s) lyi
 ### Example
 
 <img width="462" alt="Screenshot 2024-06-24 at 4 48 41 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/fd9e65ae-b5b5-4756-adde-61335ded609f">
+
+## Tags
+
+### Example
 
 # HTML Tags
 
