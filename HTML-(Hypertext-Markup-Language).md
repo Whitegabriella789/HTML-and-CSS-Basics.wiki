@@ -36,7 +36,9 @@ The p element is used to create paragraphs of text on a webpage, typically under
 
 ### Example
 
-<img width="475" alt="Screenshot 2024-06-24 at 3 56 21 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/45515075-09d6-43c2-b05e-94bf17f8516c">
+<img width="467" alt="Screenshot 2024-06-24 at 4 02 27 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/82d5322c-ac0c-459b-a092-a574feda0de2">
+
+
 
 
  
