@@ -1,3 +1,15 @@
+# Common Terminology
+
+There are some terms in HTML that are commonly used and should be known when working with HTML.
+
+## Nesting
+
+Nesting is when one element is placed inside another element. The element(s) lying between the lines of another element should be indented.
+
+### Example
+
+<img width="462" alt="Screenshot 2024-06-24 at 4 48 41 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/fd9e65ae-b5b5-4756-adde-61335ded609f">
+
 # HTML Tags
 
 ## Opening and Closing Tags
@@ -37,6 +49,18 @@ The p element is used to create paragraphs of text on a webpage, typically under
 ### Example
 
 <img width="467" alt="Screenshot 2024-06-24 at 4 02 27 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/82d5322c-ac0c-459b-a092-a574feda0de2">
+
+# Content Areas
+
+Content areas are identified by elements in HTML5 which make sections easier to find and read. The usage of content elements also helps with Search Engine Optimization (SEO) and accessibility.
+
+## Main Element
+
+The main element is used for the main content within the body of the page. Needless to say, the main element should be used for important or unique content not found in other areas of the page. 
+
+### Example
+
+<img width="464" alt="Screenshot 2024-06-24 at 4 36 19 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/073f1a2c-977e-4452-9942-47b6dc289b90">
 
 # Leaving Comments
 
