@@ -12,7 +12,7 @@ HTML content is contained within an opening and closing tag.
 
 ## Heading Tags
 
-The h element is used for heading tags, which in plain text will appear as bolded and larger than paragraph text.
+The h element is used for heading tags, making the text appear to viewers as bold and larger than paragraph text.
 
 ### Example
 
@@ -22,7 +22,7 @@ The h element is used for heading tags, which in plain text will appear as bolde
 
 ## Order of Importance in Tags
 
-Heading tags (h1—h6) are used in order of importance. The lower the number, the higher the importance. It is recommended that users only use h1 once per page and that they place the less important headings below the more important ones.
+Heading tags (h1—h6 elements) are used in order of importance. The lower the number, the higher the importance. It is recommended that users only use h1 once per page and that they place the less important headings below the more important ones.
 
 ### Example
 
