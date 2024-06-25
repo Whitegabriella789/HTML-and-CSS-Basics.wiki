@@ -1,5 +1,15 @@
 # Basic Elements
 
+## Anchor
+
+The anchor element allows the user to link to another page.
+
+### Example
+
+<img width="500" alt="image" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/305d45e6-194d-4db8-af86-5090f11a00dc">
+
+@freeCodeCamp
+
 ## Image
 
 You can use the img element to add images to your webpage. The element has an opening tag without a closing tag. The img element needs a src and an alt attribute. The src attribute is used to provide the image by specifying its location, while the alt attribute is used for screen readers to improve accessibility. 
