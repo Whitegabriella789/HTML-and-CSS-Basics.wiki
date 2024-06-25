@@ -2,7 +2,7 @@
 
 ## Image
 
-You can use the img element to add images to your webpage. The element has an opening tag without a closing tag.
+You can use the img element to add images to your webpage. The element has an opening tag without a closing tag. The img element needs a src and an alt attribute. The src attribute is used to provide the image by specifying its location, while the alt attribute is used for screen readers to improve accessibility. 
 
 ### Example
 
@@ -12,9 +12,17 @@ You can use the img element to add images to your webpage. The element has an op
 
 Special words used inside the opening tag of an element to control the element's behavior.
 
+## Alternative
+
+The alt attribute provides alternative text for an image or visual if a user cannot view the image or visual.
+
+### Example
+
+
+
 ## Source
 
-The src attribute is used to specify where the element is coming from, **typically** in the form of a URL. 
+The src attribute specifies where the element is coming from, **typically** in the form of a URL. 
 
 ### Example
 
