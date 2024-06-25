@@ -70,6 +70,14 @@ The text between the tags <img width="40" alt="image" src="https://github.com/Wh
 
 <img width="371" alt="Screenshot 2024-06-24 at 5 10 20 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/fe93651e-b06c-45ea-b7eb-eb99830750c6">
 
+## Root
+
+The top-element, or root of an HTML document.
+
+### Example
+
+<img width="60" alt="image" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/ed1bd428-3571-405c-a04a-ca48c5f0fb01">
+
 ## Self-Closing Tag
 
 A tag for an element without a closing tag.
