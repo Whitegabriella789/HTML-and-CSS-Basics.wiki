@@ -10,6 +10,14 @@ The anchor element allows the user to link to another page.
 
 @freeCodeCamp
 
+## Base
+
+Specifies the base URL to use for all relative URLs in a document.
+
+### Example
+
+<img width="120" alt="image" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/2a26d2eb-ce8b-4c96-bfd6-f6566ca6bb27">
+
 ## Image
 
 You can use the img element to add images to your webpage. The element has an opening tag without a closing tag. The img element needs a src and an alt attribute. The src attribute is used to provide the image by specifying its location, while the alt attribute is used for screen readers to improve accessibility. 
@@ -17,6 +25,14 @@ You can use the img element to add images to your webpage. The element has an op
 ### Example
 
 
+
+## HTML
+
+The main root of an HTML document.
+
+### Example
+
+<img width="120" alt="image" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/ed1bd428-3571-405c-a04a-ca48c5f0fb01">
 
 # Attributes
 
