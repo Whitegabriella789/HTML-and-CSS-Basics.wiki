@@ -6,7 +6,7 @@ The anchor element allows the user to link to another page. It must be used in c
 
 ### Example
 
-<img width="500" alt="image" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/305d45e6-194d-4db8-af86-5090f11a00dc">
+
 
 @freeCodeCamp
 
