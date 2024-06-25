@@ -1,6 +1,6 @@
 # Basic Elements
 
-## img
+## Image
 
 You can use the img element to add images to your webpage. The element has an opening tag without a closing tag.
 
@@ -12,7 +12,7 @@ You can use the img element to add images to your webpage. The element has an op
 
 Content areas are identified by elements in HTML5 which make sections easier to find and read. The usage of content elements also helps with Search Engine Optimization (SEO) and accessibility.
 
-## Main Element
+## Main 
 
 The main element is used for the main content within the body of the page. Needless to say, the main element should be used for important or unique content not found in other areas of the page. 
 
