@@ -18,6 +18,14 @@ Specifies the base URL to use for all relative URLs in a document.
 
 <img width="120" alt="image" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/2a26d2eb-ce8b-4c96-bfd6-f6566ca6bb27">
 
+## Heading
+
+The h element is used for heading tags, making the text appear to viewers as bold and larger than paragraph text.
+
+### Example
+
+<img width="400" alt="Screenshot 2024-06-24 at 3 19 05 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/c5ddc725-dd37-4a75-b42e-07d33fe6844c">
+
 ## Image
 
 You can use the img element to add images to your webpage. The element has an opening tag without a closing tag. The img element needs a src and an alt attribute. The src attribute is used to provide the image by specifying its location, while the alt attribute is used for screen readers to improve accessibility. 
