@@ -2,7 +2,7 @@
 
 ## Anchor
 
-The anchor element allows the user to link to another page.
+The anchor element allows the user to link to another page. It must be used in conjunction with the href attribute, or the link’s destination is not attributed to the element.
 
 ### Example
 
@@ -45,6 +45,16 @@ The alt attribute provides alternative text for an image or visual if a user can
 ### Example
 
 <img width="372" alt="image" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/31cbd03e-2ea6-4f1a-b55c-2bf5a8eb5095">
+
+@freeCodeCamp
+
+## Hypertext Reference Attribute
+
+The href attribute specifies the URL of a page that an inserted link navigates to.
+
+### Example
+
+<img width="500" alt="image" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/57394395-b005-47e9-b320-1caf0287c218">
 
 @freeCodeCamp
 
