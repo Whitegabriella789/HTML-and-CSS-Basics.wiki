@@ -18,7 +18,9 @@ The alt attribute provides alternative text for an image or visual if a user can
 
 ### Example
 
+<img width="372" alt="image" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/31cbd03e-2ea6-4f1a-b55c-2bf5a8eb5095">
 
+@freeCodeCamp
 
 ## Source
 
