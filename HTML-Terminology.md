@@ -10,6 +10,14 @@ All element tags in HTML are enclosed within angle brackets (<>).
 
 <img width="53" alt="Screenshot 2024-06-24 at 4 54 57 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/eee3f3c3-153a-4666-afa0-11c155a6ec6c">
 
+## Attributes
+
+Special words used inside the opening tag of an element to control the element's behavior.
+
+### Example
+
+
+
 ## DOCTYPE Declaration
 
 Defines the doctype.
