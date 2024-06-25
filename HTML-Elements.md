@@ -8,6 +8,18 @@ You can use the img element to add images to your webpage. The element has an op
 
 
 
+# Attributes
+
+Special words used inside the opening tag of an element to control the element's behavior.
+
+## Source
+
+The src attribute is used to specify where the element is coming from, **typically** in the form of a URL. 
+
+### Example
+
+
+
 # Content Areas
 
 Content areas are identified by elements in HTML5 which make sections easier to find and read. The usage of content elements also helps with Search Engine Optimization (SEO) and accessibility.
