@@ -42,7 +42,7 @@ The p element is used to create paragraphs of text on a webpage, typically under
 
 ## Commenting in HTML
 
-You can leave comments that appear in the code but are hidden when previewing or viewing the result. To do so in HTML, you would start with <!-- and end the comment with -->. The comment can be of any length and any number of lines.
+You can leave comments that appear in the code but are hidden when previewing or viewing the result. The comment can be of any length and any number of lines.
 
 ### Example
 
