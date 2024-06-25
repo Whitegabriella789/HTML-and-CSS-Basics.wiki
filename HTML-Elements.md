@@ -26,14 +26,6 @@ The h element is used for heading tags, making the text appear to viewers as bol
 
 <img width="400" alt="Screenshot 2024-06-24 at 3 19 05 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/c5ddc725-dd37-4a75-b42e-07d33fe6844c">
 
-## Image
-
-You can use the img element to add images to your webpage. The element has an opening tag without a closing tag. The img element needs a src and an alt attribute. The src attribute is used to provide the image by specifying its location, while the alt attribute is used for screen readers to improve accessibility. 
-
-### Example
-
-
-
 ## HTML
 
 The main root of an HTML document.
@@ -41,6 +33,21 @@ The main root of an HTML document.
 ### Example
 
 <img width="120" alt="image" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/ed1bd428-3571-405c-a04a-ca48c5f0fb01">
+
+## Image
+
+You can use the img element to add images to your webpage. The element has an opening tag without a closing tag. The img element needs a src and an alt attribute. The src attribute is used to provide the image by specifying its location, while the alt attribute is used for screen readers to improve accessibility. 
+
+### Example
+
+
+## Paragraph
+
+The p element is used to create paragraphs of text on a webpage, typically under the heading(s).
+
+### Example
+
+<img width="467" alt="Screenshot 2024-06-24 at 4 02 27 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/82d5322c-ac0c-459b-a092-a574feda0de2">
 
 # Attributes
 
