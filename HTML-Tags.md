@@ -1,4 +1,4 @@
-# HTML Tags
+# HTML Basic Tags
 
 ## Opening and Closing Tags
 
