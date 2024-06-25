@@ -2,7 +2,7 @@
 
 ## Anchor
 
-The anchor element allows the user to link to another page. It must be used in conjunction with the href attribute, or the link’s destination is not attributed to the element.
+The anchor element allows the user to link to another page. It must be used in conjunction with the href attribute, or the link’s destination is not attributed to the element. A link's text must be placed between the opening and closing tags of an anchor (a) element.
 
 ### Example
 
