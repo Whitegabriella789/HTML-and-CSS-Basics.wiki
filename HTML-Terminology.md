@@ -62,6 +62,14 @@ The text between the tags <p> and </p>.
 
 <img width="371" alt="Screenshot 2024-06-24 at 5 10 20 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/fe93651e-b06c-45ea-b7eb-eb99830750c6">
 
+## Self-Closing Tag
+
+A tag for an element without a closing tag.
+
+### Example
+
+
+
 ## Syntax
 
 ### Example
