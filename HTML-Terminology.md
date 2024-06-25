@@ -56,7 +56,7 @@ Nesting is when one element is placed inside another element. The element(s) lyi
 
 ## Page
 
-The visible page that lies between the <body> and </body> tags.
+The visible page that lies between the <img width="50" alt="image" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/8f92a4b9-70ba-4355-b655-54cec922e2e4"> and <img width="60" alt="image" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/1dae8f66-4e2d-4e4f-b059-7b02e43b66cb"> tags.
 
 ### Example
 
@@ -64,7 +64,7 @@ The visible page that lies between the <body> and </body> tags.
 
 ## Paragraph
 
-The text between the tags <p> and </p>.
+The text between the tags <img width="40" alt="image" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/a5670804-41c3-4d10-ac9b-d9a9c03d79ee"> and <img width="40" alt="image" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/ce20f56f-a411-4c13-846b-63b84faeba91">.
 
 ### Example
 
@@ -80,7 +80,11 @@ A tag for an element without a closing tag.
 
 ## Syntax
 
+
+
 ### Example
+
+
 
 ## Tags
 
