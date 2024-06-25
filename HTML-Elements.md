@@ -1,4 +1,12 @@
-img
+# Basic Elements
+
+## img
+
+You can use the img element to add images to your webpage. The element has an opening tag without a closing tag.
+
+### Example
+
+
 
 # Content Areas
 
