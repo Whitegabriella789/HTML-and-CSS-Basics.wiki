@@ -81,6 +81,14 @@ The src attribute specifies where the element is coming from, **typically** in t
 
 
 
+## Target
+
+The target attribute is used to open a linked document in a new tab. 
+
+### Example
+
+
+
 # Content Areas
 
 Content areas are identified by elements in HTML5 which make sections easier to find and read. The usage of content elements also helps with Search Engine Optimization (SEO) and accessibility.
