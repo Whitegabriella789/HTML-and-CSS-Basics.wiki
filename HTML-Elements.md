@@ -58,6 +58,14 @@ Used to define specific sections within a document.
 <img width="360" alt="Screenshot 2024-07-02 at 3 00 14 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/b0d83674-aa3e-4f44-81a2-4d7fc81d5be0">
 @freeCodeCamp
 
+## Unordered List
+
+This element, ul, is meant for a list of items that have no particular numerical order to them.
+
+### Example
+
+
+
 # Attributes
 
 Special words used inside the opening tag of an element to control the element's behavior.
