@@ -41,6 +41,14 @@ You can use the img element to add images to your webpage. The element has an op
 ### Example
 
 
+## List
+
+The li element is used for list items, whether or not they have a numerical order.
+
+### Example
+
+<img width="238" alt="Screenshot 2024-07-02 at 3 10 31 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/1995e3e2-add0-412d-b987-cc25613ba94d">
+
 ## Paragraph
 
 The p element is used to create paragraphs of text on a webpage, typically under the heading(s).
