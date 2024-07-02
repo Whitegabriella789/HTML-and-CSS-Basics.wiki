@@ -1,1 +1,1 @@
-Welcome to the HTML-Basics wiki! The following pages cover the basics of the web design languages HTML (Hypertext Markup Language) and CSS (Cascading Style Sheets). HTML is used for the content of a webpage, while CSS is used for the design aspects.
+Welcome to the HTML-Basics wiki! The following pages cover the basics of HTML (Hypertext Markup Language), a web design language used for the content of a webpage.
