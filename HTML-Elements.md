@@ -49,6 +49,15 @@ The p element is used to create paragraphs of text on a webpage, typically under
 
 <img width="467" alt="Screenshot 2024-06-24 at 4 02 27 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/82d5322c-ac0c-459b-a092-a574feda0de2">
 
+## Section
+
+Used to define specific sections within a document.
+
+### Example
+
+<img width="360" alt="Screenshot 2024-07-02 at 3 00 14 PM" src="https://github.com/Whitegabriella789/HTML-and-CSS-Basics/assets/172323441/b0d83674-aa3e-4f44-81a2-4d7fc81d5be0">
+@freeCodeCamp
+
 # Attributes
 
 Special words used inside the opening tag of an element to control the element's behavior.
